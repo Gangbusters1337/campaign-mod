@@ -1,20 +1,23 @@
-# Titanfall 2 Campaign Mod (v1)
+# Titanfall 2: Campaign Combat Overhaul (v1)
 
-A singleplayer campaign mod for Titanfall 2 built on Icepick.
+A singleplayer campaign mod for Titanfall 2 built on Icepick, turning the campaign into almost non-stop action from start to finish with glowing weapon armory boxes across every mission.
 
 **[Download v1 (Latest Release)](https://github.com/Gangbusters1337/campaign-mod/releases/tag/v1)**
 
+![Armory Box Hologram](assets/armory-hologram.jpg)
+
 ## What it adds
+
+### Almost non-stop action across every mission
+- Way more enemies across the entire campaign (Crash Site through The Fold Weapon), with hand-placed reinforcements, more active runners/flanking, ambush groups, and extra waves filling in quiet stretches.
+- Added new drone waves on wallruns, waiting sections, and 4 plasma drones at the top of the dish tower in The Beacon.
+- Tuned mission by mission through full playthroughs so checkpoints, triggers, scripted sequences, and doors don't break.
+- Added a mid-climb checkpoint halfway up the Climb Dish tower in The Beacon and fixes for a few vanilla bugs/softlocks.
 
 ### Weapon armory boxes across the campaign
 - Glowing Pelican cases placed throughout every mission (including on the Malta ship in The Ark, moving with the ship).
-- Opening a box pops up a 3D hologram menu without locking your camera.
-- Pick from 16 weapons, optics (with working reticles on Wingman / Wingman Elite), 2 mods, and ammo refills on any level.
-
-### More enemies and reworked fights across every mission
-- Added enemies, more aggressive flanking/runners, and rebalanced fights from Crash Site all the way to The Fold Weapon.
-- Added new drone waves (wallruns, waiting sections, and 4 plasma drones at the top of the dish tower in The Beacon).
-- Added a mid-climb checkpoint halfway up the Climb Dish tower in The Beacon.
+- Opening a box pops up a 3D hologram menu without locking your camera (controller and keyboard/mouse supported).
+- Pick from 16 weapons, working optics (including reticles on Wingman / Wingman Elite), 2 mods, and ammo refills on any level.
 
 ### Weapon tweaks
 - Hold `2` or `3` (or `Y` / `Triangle` on controller) for `0.75s` to cycle your pistols.
@@ -26,7 +29,7 @@ A singleplayer campaign mod for Titanfall 2 built on Icepick.
 2. Download and **extract** `Titanfall2-Campaign-Mod-v1.zip` from the [v1 Release page](https://github.com/Gangbusters1337/campaign-mod/releases/tag/v1).
 3. Double-click **`INSTALL.bat`** (extract first, don't run from inside the zip preview).
 
-The installer auto-detects Steam, EA App/Origin, and standalone installs, verifies all 172 files, creates a red Pilot helmet Desktop shortcut, and opens Icepick automatically. Click **Campaign** inside Icepick to play.
+The installer auto-detects Steam, EA App/Origin, and standalone installs, verifies all 172 files, creates a red Pilot helmet Desktop shortcut (`Titanfall 2 - Campaign Playtest`), and opens Icepick automatically. Click **Campaign** inside Icepick to play.
 
 - **Verify files:** `Files\VERIFY.bat`
 - **Uninstall:** `Files\UNINSTALL.bat`
