@@ -1,0 +1,21 @@
+{
+  "Name": "Campaign Enemy Multiplier",
+  "Description": "Campaign encounter additions.",
+  "CustomScripts": [
+    {
+      "Path": "sh_campaign_pistol_selector.nut",
+      "RunOn": "CLIENT",
+      "ClientCallback": "CampaignPistol_Init"
+    },
+    {
+      "Path": "sp/campaign_enemy_multiplier.nut",
+      "RunOn": "SERVER",
+      "ServerCallback": "CampaignEnemyMultiplier_Init"
+    },
+    {
+      "Path": "client/cl_campaign_enemy_aftermath.nut",
+      "RunOn": "CLIENT",
+      "ClientCallback": "CampaignEnemyMultiplier_ClientAftermathInit"
+    }
+  ]
+}
