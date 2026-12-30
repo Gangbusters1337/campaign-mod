@@ -1,74 +1,56 @@
-# Titanfall 2 Campaign Mod — v1
+# Titanfall 2 Campaign Mod (v1)
 
-A full-campaign single-player overhaul for **Titanfall 2**, built on a custom **Icepick** runtime.
+A singleplayer campaign mod for Titanfall 2 built on Icepick.
 
 **[Download v1 (Latest Release)](https://github.com/Gangbusters1337/campaign-mod/releases/tag/v1)**
 
----
+## What it adds
 
-## Features
+### Weapon armory boxes across the campaign
+- Glowing Pelican cases placed throughout every mission (including on the Malta ship in The Ark, moving with the ship).
+- Opening a box pops up a 3D hologram menu without locking your camera.
+- Pick from 16 weapons, optics (with working reticles on Wingman / Wingman Elite), 2 mods, and ammo refills on any level.
 
-### 3D Holographic Weapon Armory Cases
-- Interactive Pelican weapon cases placed throughout every mission (including moving-ship tracking on *The Ark / Malta*).
-- Animated open lids, emitter light cones, and a 3D hologram carousel that never locks your camera.
-- Swap between **16 curated weapons**, working **optics**, **dual mods**, and **ammo refills** on any level.
+### More enemies and reworked fights across every mission
+- Added enemies, more aggressive flanking/runners, and rebalanced fights from Crash Site all the way to The Fold Weapon.
+- Added new drone waves (wallruns, waiting sections, and 4 plasma drones at the top of the dish tower in The Beacon).
+- Added a mid-climb checkpoint halfway up the Climb Dish tower in The Beacon.
 
-### Full-Campaign Encounter Overhaul
-- Hand-authored enemy additions, active runners, flanking waves, and reworked pacing across the whole campaign.
-- Covers *Crash Site*, *Blood and Rust*, *Into the Abyss*, *Effect and Cause*, *The Beacon*, *The Ark*, and *The Fold Weapon*.
-- Smarter drone waves (approach, waiting, wallrun, and top-tower plasma drones) plus a new mid-climb checkpoint on *The Beacon*'s Climb Dish tower.
+### Weapon tweaks
+- Hold `2` or `3` (or `Y` / `Triangle` on controller) for `0.75s` to cycle your pistols.
+- Walking over dropped weapons refills ammo across weapon types.
 
-### Quality-of-Life & Weapons
-- **Quick Pistol Cycling:** Hold `2` or `3` (or controller `Y` / `Triangle`) for `0.75s` to cycle carried supported pistols.
-- **Wingman Elite** carries over cleanly between chapters, with working optic reticles.
-- Walking over dropped weapons resupplies ammo across weapon types.
-
-### Clean & Reversible Install
-- Installs into its own isolated folder alongside Titanfall 2 with a custom red Pilot-helmet Desktop shortcut.
-- Never modifies base game files, campaign saves, key bindings, multiplayer, or Northstar.
-
----
-
-## Install (3 Steps)
+## Install (3 steps)
 
 1. Close **Titanfall 2** and **Icepick**.
-
 2. Download and **extract** `Titanfall2-Campaign-Mod-v1.zip` from the [v1 Release page](https://github.com/Gangbusters1337/campaign-mod/releases/tag/v1).
+3. Double-click **`INSTALL.bat`** (extract first, don't run from inside the zip preview).
 
-3. Double-click **`INSTALL.bat`** *(extract first — don't run from inside the zip preview)*.
-
-The installer auto-detects Steam, EA App/Origin, and standalone installs, verifies all `172` files, creates a Desktop shortcut, and opens Icepick automatically. Click **Campaign** inside Icepick to play.
+The installer auto-detects Steam, EA App/Origin, and standalone installs, verifies all 172 files, creates a red Pilot helmet Desktop shortcut, and opens Icepick automatically. Click **Campaign** inside Icepick to play.
 
 - **Verify files:** `Files\VERIFY.bat`
-- **Uninstall cleanly:** `Files\UNINSTALL.bat`
-
----
+- **Uninstall:** `Files\UNINSTALL.bat`
 
 ## Controls
 
-- **Armory Cases:** Press **Use** on a glowing case to open the hologram menu. Browse left/right, select to pick optics/mods or equip, and back out to close.
-
-- **Pistol Cycling:** Short press `1` / `2` for normal weapon switching. Hold `2` or `3` (or `Y` / `Triangle`) for `0.75s` to cycle supported sidearms.
-
----
+- **Armory boxes:** Walk up to a glowing case and press **Use** to open the 3D hologram menu. Browse left/right, select to pick optics/mods or equip, and back out to close.
+- **Pistol cycling:** Short press `1` / `2` for normal weapon switching (your custom keybinds are preserved). Hold `2` or `3` (or `Y` / `Triangle`) for `0.75s` to cycle carried pistols.
 
 ## FAQ
 
 **Does this touch multiplayer or Northstar?**
-No — strictly single-player campaign only. It installs in a separate folder (`Titanfall 2\tools\CampaignEnemyMultiplier-Playtest\Icepick`) and leaves base files, saves, multiplayer, and Northstar completely untouched.
+No. Singleplayer campaign only. It installs into its own separate folder (`Titanfall 2\tools\CampaignEnemyMultiplier-Playtest\Icepick`) and never touches base game files, saves, keybinds, multiplayer, or Northstar.
 
-**Steam & EA App supported?**
-Yes — supports Steam, EA App/Origin, and standalone installs.
+**Does it work on Steam and EA App?**
+Yes. Supports Steam, EA App/Origin, and standalone installs.
 
 **Why did Windows SmartScreen / Defender warn me?**
-Like standard **Icepick** releases, this injects `TTF2SDK.dll` into `Titanfall2.exe` for single-player scripts and uses an unsigned `.bat` installer, which commonly triggers false-positive warnings. You can verify the exact SHA-256 checksum below.
+This mod uses Icepick (`TTF2SDK.dll`) to load singleplayer scripts into `Titanfall2.exe` plus an unsigned `.bat` installer, which commonly triggers false positives just like normal Icepick builds. You can check the SHA-256 hash below.
 
 **Upgrading from an older beta?**
-`INSTALL.bat` backs up any previous install automatically. If upgrading mid-chapter, use **Mission Select** if `Continue` behaves unexpectedly.
+`INSTALL.bat` backs up any previous install automatically. If upgrading mid-chapter, use **Mission Select** if `Continue` acts weird.
 
----
-
-## Checksum (`v1`)
+## SHA-256 Checksum (`v1`)
 
 | File | Size | SHA-256 |
 | --- | --- | --- |
@@ -78,8 +60,6 @@ Like standard **Icepick** releases, this injects `TTF2SDK.dll` into `Titanfall2.
 Get-FileHash .\Titanfall2-Campaign-Mod-v1.zip -Algorithm SHA256
 ```
 
----
-
 ## Credits
 
-Built on the open-source **Titanfall 2 Icepick** / **TTF2SDK** framework (see `Files\THIRD_PARTY_NOTICES.txt` inside the package). Requires a legitimately owned PC copy of Titanfall 2.
+Built on the open-source **Titanfall 2 Icepick** / **TTF2SDK** framework (see `Files\THIRD_PARTY_NOTICES.txt` inside the package). Requires an owned PC copy of Titanfall 2.
