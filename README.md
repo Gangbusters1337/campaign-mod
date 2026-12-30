@@ -25,6 +25,9 @@ A singleplayer campaign mod for Titanfall 2 built on Icepick, turning the campai
 
 ## Install (3 steps)
 
+> [!NOTE]
+> Always download the release archive from the **[v1 Release page](https://github.com/Gangbusters1337/campaign-mod/releases/tag/v1)** — do **not** use GitHub's **Code → Download ZIP** button. The [`source/`](source/) folder in this repository is a read-only code mirror for inspection, not an installer.
+
 1. Close **Titanfall 2** and **Icepick**.
 2. Download and **extract** `Titanfall2-Campaign-Mod-v1.zip` from the [v1 Release page](https://github.com/Gangbusters1337/campaign-mod/releases/tag/v1).
 3. Double-click **`INSTALL.bat`** (extract first, don't run from inside the zip preview).
@@ -39,6 +42,13 @@ The installer auto-detects Steam, EA App/Origin, and standalone installs, verifi
 - **Armory boxes:** Walk up to a glowing case and press **Use** to open the 3D hologram menu. Browse left/right, select to pick optics/mods or equip, and back out to close.
 - **Pistol cycling:** Short press `1` / `2` for normal weapon switching (your custom keybinds are preserved). Hold `2` or `3` (or `Y` / `Triangle`) for `0.75s` to cycle carried pistols.
 
+## Source Code & Safety
+
+Want to inspect what the mod and installer do before downloading? Browse the [`source/`](source/) folder directly on GitHub:
+- **Installer scripts:** [`source/installer/`](source/installer/) (`Titanfall-Campaign-Installer.ps1`, `INSTALL.bat`, `VERIFY.bat`, `UNINSTALL.bat`, `PAYLOAD_MANIFEST.json`) — plain text, zero network calls.
+- **Mod scripts:** [`source/mod/Campaign.EnemyMultiplier/`](source/mod/Campaign.EnemyMultiplier/) (`mod.json`, Squirrel `.nut`/`.gnut` scripts, weapon/impact configs).
+- **Runtime binaries (release zip only):** There is only **one `.exe`** in the package (`Titanfall-2-Icepick.exe`, the open-source [Icepick](https://github.com/Titanfall-Mods/Titanfall-2-Icepick) launcher), plus `TTF2SDK.dll` (custom build of open-source [TTF2SDK](https://github.com/Titanfall-Mods/TTF2SDK)) and `Newtonsoft.Json.dll` (open-source [Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json)). See [`source/README.md`](source/README.md) for the full file breakdown and SHA-256 hashes.
+
 ## FAQ
 
 **Does this touch multiplayer or Northstar?**
@@ -47,8 +57,8 @@ No. Singleplayer campaign only. It installs into its own separate folder (`Titan
 **Does it work on Steam and EA App?**
 Yes. Supports Steam, EA App/Origin, and standalone installs.
 
-**Why did Windows SmartScreen / Defender warn me?**
-This mod uses Icepick (`TTF2SDK.dll`) to load singleplayer scripts into `Titanfall2.exe` plus an unsigned `.bat` installer, which commonly triggers false positives just like normal Icepick builds. You can check the SHA-256 hash below.
+**Why did Windows SmartScreen / Defender warn me (or why does it run multiple scripts/EXEs)?**
+There is only one `.exe` in the package (`Titanfall-2-Icepick.exe`). Running `INSTALL.bat` invokes Windows PowerShell (`Titanfall-Campaign-Installer.ps1`) to copy/verify files, requests UAC elevation if Titanfall 2 is in `Program Files`, and launches Icepick, which injects `TTF2SDK.dll` into `Titanfall2.exe` to load singleplayer scripts. Unsigned `.bat`/`.ps1` installers plus DLL injection commonly trigger Defender/SmartScreen false positives just like normal Icepick and Northstar builds. You can read every script in [`source/`](source/) and verify the SHA-256 checksums below.
 
 **Upgrading from an older beta?**
 `INSTALL.bat` backs up any previous install automatically. If upgrading mid-chapter, use **Mission Select** if `Continue` acts weird.

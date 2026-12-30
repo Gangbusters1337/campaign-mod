@@ -1,0 +1,18 @@
+{
+    "Scope":  "all-authored",
+    "Features":  {
+                     "armoryBoxes":  true,
+                     "pistolCycle":  true
+                 },
+    "Runtime":  {
+                    "kind":  "custom-icepick",
+                    "files":  {
+                                  "Titanfall-2-Icepick.exe":  "F94288A80651AB0842490EB85B25ADA122B09BAEE1996C86E6F28C35C2251C7D",
+                                  "TTF2SDK.dll":  "452CCE9C189BC80DA19880B06B57BDF35CF76DCC1C4FECE090BE6E845BE24816",
+                                  "Newtonsoft.Json.dll":  "F58C374FFCAAE4E36D740D90FBF7FE70D0ABB7328CD9AF3A0A7B70803E994BA4",
+                                  "data/pakcache.dat":  "8B7A3557C5D671C264450A86697F17B788D93EE2E662704E95E4794FF01C0CA4"
+                              }
+                },
+    "ReleaseName":  "full-campaign-beta-2026-12-13",
+    "Commit":  "ba210935c7ef3f5ff8ec039d7f96cf231830d73c"
+}

@@ -1,0 +1,867 @@
+{
+    "SchemaVersion":  1,
+    "HashAlgorithm":  "SHA256",
+    "Files":  [
+                  {
+                      "Path":  "campaign-playtest.ico",
+                      "Length":  65352,
+                      "Sha256":  "C1FBE1585FCFC7E03689428CE56679A3B33F0815570BE3E0DF257B5C06AA0BFB"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/mod.json",
+                      "Length":  557,
+                      "Sha256":  "2760DA33424B17A80EC6E72C6C2C38EE4B09AD199A20C4AF251F5825BC41D007"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/campaign_armory/armory_bulb.mdl",
+                      "Length":  22757,
+                      "Sha256":  "4DD83830FBB3DA03270D541FB7D013B6D97995B8257EE4978883B83C0DDB7348"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/campaign_armory/armory_ring.mdl",
+                      "Length":  132592,
+                      "Sha256":  "B74605A40666A5250689D28BB34D1B88A978DD07D1B3D5CA1E768B285AE236F9"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/containers/pelican_case_large.mdl",
+                      "Length":  342125,
+                      "Sha256":  "B4C2661CC8D8ABA8C6B7563D83A2BF9438250059908A66673D66F5934A304D7F"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/containers/pelican_case_large_open.mdl",
+                      "Length":  467458,
+                      "Sha256":  "3A7944D8BAB70A55DCFAE96644D6DD9349417EEA6B95D3AEE39F651891D3BDCD"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/alternator_smg/ptpov_alternator_smg.mdl",
+                      "Length":  2815731,
+                      "Sha256":  "0D766302DF377A1AAB56D666A5399E718287AE7870E5A1F7766B1CB1554234B9"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/alternator_smg/w_alternator_smg.mdl",
+                      "Length":  620454,
+                      "Sha256":  "18A6E137F0203DD88C865342AD6CB6A0579DEC7B298D64D611F8CAFEFF515AB8"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/alternator_smg/w_alternator_smg_stow.mdl",
+                      "Length":  421171,
+                      "Sha256":  "2F53CBEBE6B4B7E95677B54D8A9269E7F8054D7E12F2FCFEA741072E6428753F"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/at_rifle/ptpov_at_rifle.mdl",
+                      "Length":  4768388,
+                      "Sha256":  "22CBA852A0F7708AFFD4F89FB67F21DC6BA73C98151E4139BF3EBEF8036EAF4A"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/at_rifle/w_at_rifle.mdl",
+                      "Length":  1249415,
+                      "Sha256":  "C1D5B7D5ABD7558DD251B9842AAAB7CED6EA243DD24C8F42096077BEDB55B0A7"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/b3wing/ptpov_b3wing.mdl",
+                      "Length":  2106074,
+                      "Sha256":  "B6D8E1A8E294B4E6027922B12FE8C3927280BA181BF94CD151046C47C9266CEA"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/b3wing/w_b3wing.mdl",
+                      "Length":  492970,
+                      "Sha256":  "E81B7767BEE43C5B7D3EC235D71EF1B415E88D5CB3A47DF91805DB6F411A7168"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/bullets/projectile_20mm.mdl",
+                      "Length":  10406,
+                      "Sha256":  "5D7436CC43A9BC18373F4DD9538BB0F9D1919E8DB1B5E16C5E2A2BA6BE750D4B"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/car101/ptpov_car101.mdl",
+                      "Length":  3075975,
+                      "Sha256":  "D9386226CBCE474856B23C462992EF3312C8E61C6749EAC4560022E7305C5E72"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/car101/w_car101.mdl",
+                      "Length":  739889,
+                      "Sha256":  "CF6B56F8C9D9F3563D81821469F9AFE2C5134D3D7B66A151E8A050E2CFF8F007"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/doubletake/ptpov_doubletake.mdl",
+                      "Length":  5351841,
+                      "Sha256":  "FDE6A9D66035380B12546587A70342323839B560288082C101E6C57A11BBD093"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/doubletake/w_doubletake.mdl",
+                      "Length":  1260763,
+                      "Sha256":  "6CE3A1031D6AFB0F4BAA4B1A0B9D362687F2C42DB820125C2FA4389372F4D04D"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/g2/ptpov_g2a4.mdl",
+                      "Length":  3157106,
+                      "Sha256":  "3676BE493C7DB245313E38393C27D09F291BDC8F3843A9EF3B11E671A54582AA"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/g2/w_g2a4.mdl",
+                      "Length":  668015,
+                      "Sha256":  "A6B1228A79F3CC53F4A2DD0A3203A8797011FDB6A16AE96F9D695853202B5758"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/hemlock_br/ptpov_hemlock_br.mdl",
+                      "Length":  2664261,
+                      "Sha256":  "B77A0C15AFAA08C50C312728DDE270514824B5C09EDAC384E08D0E013C826ED4"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/hemlock_br/w_hemlock_br.mdl",
+                      "Length":  864725,
+                      "Sha256":  "1304EDD086A980EA5511E421746C59F49585CCEF42A8E1CA391A677E9EE5D35C"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/hemlok_smg/ptpov_hemlok_smg.mdl",
+                      "Length":  2495271,
+                      "Sha256":  "32AD114077533BB650D591CB65BE5D5F1CA29845251DDDB2D9560AE6E7842BDE"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/hemlok_smg/w_hemlok_smg.mdl",
+                      "Length":  795703,
+                      "Sha256":  "EA7BC9FBC93AB0C8441A187420FC3726AF5541F475952FC332E93B3A75ED3E63"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/lmg_hemlok/ptpov_lmg_hemlok.mdl",
+                      "Length":  4367420,
+                      "Sha256":  "087E4AC1937FD3D098F35DFA9C0350145B2AC6A9CEA5685179CA388CC562F50E"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/lmg_hemlok/w_lmg_hemlok.mdl",
+                      "Length":  897987,
+                      "Sha256":  "D8F697B7D69256EC6CD94AF672A8C53BD4A2D4C7D519682AACFCA5D6086F6893"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/m1a1_hemlok/ptpov_hemlok.mdl",
+                      "Length":  3081914,
+                      "Sha256":  "1C15A9D044DBEFFAED28730329216082DA9136761C3B112EF609A56521316722"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/m1a1_hemlok/w_hemlok.mdl",
+                      "Length":  709417,
+                      "Sha256":  "D49A73A45A218B2C071EDC5999F4608516C0DD64F3DA22B74EB150D44AA51368"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/mastiff_stgn/ptpov_mastiff.mdl",
+                      "Length":  3247804,
+                      "Sha256":  "1D8167B95090479A5BEA06C18783B4E554E68B0D8A0ED597252A652E2A699196"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/mastiff_stgn/w_mastiff.mdl",
+                      "Length":  562497,
+                      "Sha256":  "6EADFB9076D048F5C2DA82E66CC90600883B0BE8EBFE4872B27B5605278CA057"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/p2011/ptpov_p2011.mdl",
+                      "Length":  1321842,
+                      "Sha256":  "EDFA801509B9E03A9C5C4B3CCA46485310CF010A0E275AE962D1DC6E7DFDB2FE"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/p2011/w_p2011.mdl",
+                      "Length":  269190,
+                      "Sha256":  "C70B42625D71CEA3680FFA38D019E9F04C5B8EB67AF14D45EAD3A3CE12E0A207"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/p2011_auto/ptpov_p2011_auto.mdl",
+                      "Length":  1417906,
+                      "Sha256":  "88C6297C31A54594669881ABE2F5161E6652B63CF9C88F4089E11387AB690FB3"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/p2011_auto/w_p2011_auto.mdl",
+                      "Length":  332600,
+                      "Sha256":  "90B06636EB16DF8C8BDA9CEBDD6C3F953ACF89985999A970D088EAB31B86F49C"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/pstl_sa3/ptpov_pstl_sa3.mdl",
+                      "Length":  2058697,
+                      "Sha256":  "F7D5054D3134107E1C365DE8737E7A0A8D7F0C00D48258D8D12B8A186AF3C384"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/pstl_sa3/w_pstl_sa3.mdl",
+                      "Length":  447111,
+                      "Sha256":  "8B91E9A0BBF7BA5303101A7F662FD4A9F38ED26C4279A6398C55E2D0B6D5A8F6"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/r97/ptpov_r97.mdl",
+                      "Length":  3003083,
+                      "Sha256":  "6B1D3778AE7FF04C14E5051FA16A963FE506E062AED7888ACC36DEE90382AAEE"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/r97/w_r97.mdl",
+                      "Length":  865626,
+                      "Sha256":  "1F0A834ACBAB3C0E74EA401D78AF4517D6649A07DFBDF38A9A20C926E2989C49"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/rspn101_dmr/ptpov_rspn101_dmr.mdl",
+                      "Length":  4521683,
+                      "Sha256":  "7DE0B2A312EC6C89338656C19D31E966C63B2E705EBE963F025541B8509C13A8"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/rspn101_dmr/w_rspn101_dmr.mdl",
+                      "Length":  1091639,
+                      "Sha256":  "5F4FB392214BCEFA0F35DB9C5E081A45FAA2D6603A3E5EE7176978CD289DA71E"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/vinson/ptpov_vinson.mdl",
+                      "Length":  2733513,
+                      "Sha256":  "EDA3B93A7EE5BE7E6650368F583491E871764D6998E340901F7B9FAE1A14AA1D"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/vinson/w_vinson.mdl",
+                      "Length":  976096,
+                      "Sha256":  "F3EB2AD9EA0B7297EBDF99E25FAB39620C75734DE81C6691F8C795479BB41EBA"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/w1128/ptpov_w1128.mdl",
+                      "Length":  3022639,
+                      "Sha256":  "532A20EB91061C478197E31F0934D6A1C62E6E27AFB810141D2038111B081FAF"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/w1128/w_w1128.mdl",
+                      "Length":  725208,
+                      "Sha256":  "6E40B615DA629490F418B35DF43BA804A83412CA2AE9D1E27351CC80A54838BB"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/wingman_elite/ptpov_wingman_elite.mdl",
+                      "Length":  2248780,
+                      "Sha256":  "EB1A96512232A76C4DF275DAE9D7E4E882E80DCE179C3B5E456E429671D6A973"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/models/weapons/wingman_elite/w_wingman_elite.mdl",
+                      "Length":  510410,
+                      "Sha256":  "E72F2A62055937D7D576C8FDBF29CC972D4BDF8288476675498D75C1BBC79B40"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/impacts/bullet_mastiff.txt",
+                      "Length":  3792,
+                      "Sha256":  "CF5324059633AAC6F79C65691D265D18DF2D8CDFA2FDEF698202867A68592002"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/impacts/doubletake_bullet.txt",
+                      "Length":  7776,
+                      "Sha256":  "6B447DD8D678B9F583DD9BCD9B94CEE411347D154401596EB58B45A11A0FA926"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/impacts/doubletake_bullet_elec.txt",
+                      "Length":  7970,
+                      "Sha256":  "DF61A47E7BBE85DC2DD8749CBB26F82967F429E98517389B2DC8925B8DF01578"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/impacts/exp_defender.txt",
+                      "Length":  6470,
+                      "Sha256":  "F6DC6FA3EBBEB8154307DFBF0170CAF494FEEB8A40FABCFD6F861FFC75C28FEB"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/impacts/inc_bullet.txt",
+                      "Length":  3892,
+                      "Sha256":  "4311F98CB7512635246659C4D29D97FF688ECBE485D5F9E3995246C7B59C014C"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/impacts/pulse_bullet.txt",
+                      "Length":  3957,
+                      "Sha256":  "19444E7B82237893666200DF9C525F3105755516296D6A17E678895442FDAA46"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/impacts/vinson_test.txt",
+                      "Length":  201,
+                      "Sha256":  "0D4AD4D1EC421B98E2396BEF75E76B11BB0ECB8D4D590CC23174ECA167D17379"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/impacts/wingman_elite.txt",
+                      "Length":  6847,
+                      "Sha256":  "55714DF26205D078D6E49F3B7177907E7FF1F20283D60403934FB28C01152307"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/vscripts/client/cl_campaign_enemy_aftermath.nut",
+                      "Length":  58936,
+                      "Sha256":  "6A3BE1AB31EECD3B5AD118B814F432702A8698813F3DFC0D93FF4B72F06FDA31"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/vscripts/sh_campaign_pistol_selector.nut",
+                      "Length":  37784,
+                      "Sha256":  "51370B7F134EA30B974C775002BB645B2D8EB8408E749A65B3A2E4E692178894"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/vscripts/sh_flyers.gnut",
+                      "Length":  36438,
+                      "Sha256":  "6917B42E9E8FE7111A0C80476459E22AC8D996BFC1DD0803FFE561EE1C672B3D"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/vscripts/sp/_base_gametype_sp.gnut",
+                      "Length":  17225,
+                      "Sha256":  "72B5CADA0547B4490102E1851F9EE9481C4F8B13600A76570DC1D3820EAA2CB4"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/vscripts/sp/campaign_enemy_multiplier.nut",
+                      "Length":  775624,
+                      "Sha256":  "C9F9E484DEC41B99E2A3C3E1929816CB907E4D8867C90C47B14B9EB1D0783661"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/vscripts/sp/hubs/sp_beacon_spoke0.nut",
+                      "Length":  60390,
+                      "Sha256":  "D46B1D9E4EC2511BE0A1E40D27E868C70921FB3CDCF7197A66CE36DE2133F749"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/vscripts/sp/hubs/sp_hub_timeshift.nut",
+                      "Length":  269713,
+                      "Sha256":  "D46F86365ED403C8F08A1A5AF7CB0D7BE69075EA1D324D7CB007A7245F5CDB70"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_alternator_smg.txt",
+                      "Length":  22002,
+                      "Sha256":  "8C9AACEDCE0F65FBFA2C1B4EEF3D0AEAB02E0C063CD91A69F40022E68B4961AD"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_autopistol.txt",
+                      "Length":  18134,
+                      "Sha256":  "7DCA7658232520709993C424D024AE5D1C010580762D78DBA8EBEE3DF1992BEB"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_car.txt",
+                      "Length":  19685,
+                      "Sha256":  "99ADD71B5CE6BCFC5F5C73DB831BD64B644A6509AA943C03912770850677D778"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_dmr.txt",
+                      "Length":  17408,
+                      "Sha256":  "32B04C974D6C3E743E779CEB8CE7716A387669AE6670020F96541CD711C3E737"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_doubletake.txt",
+                      "Length":  21438,
+                      "Sha256":  "2FDD6DD848DB201F77FEA6CDCB64A3DA4BCB29A79D041ECB8B5EF71C70B9AB23"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_dronebeam.txt",
+                      "Length":  7213,
+                      "Sha256":  "BE9840DC1947BDDF4CFA2AFF28EF6ED7AF6F3B2D587D5E966C89FC6A00ABE583"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_esaw.txt",
+                      "Length":  19776,
+                      "Sha256":  "2A31465E8DFF51F072C9A5B246D83C06F8B80F85C13A233420DC27194D304CAC"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_g2.txt",
+                      "Length":  18824,
+                      "Sha256":  "7E5FA35F7F1CF243A6338667F416EC340F5F4BACD7473E7B4D35FA410AC67A34"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_hemlok.txt",
+                      "Length":  19575,
+                      "Sha256":  "6083EC1EA323FF4A98CD282CBB81D392690C0332E3C64657479F3E5BEA49EF27"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_hemlok_smg.txt",
+                      "Length":  19700,
+                      "Sha256":  "E0B34E19B8385DE02084493F3FA57B47A3126DCB775BDF2FF564D26CD5740E9E"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_lmg.txt",
+                      "Length":  20886,
+                      "Sha256":  "4F62746A47A8F8B5459F5CE18F37BA72FC29468D23F3ED12FCEDBE89464C1B87"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_mastiff.txt",
+                      "Length":  18770,
+                      "Sha256":  "8D5100A7E7DC487DC9646CCD124E9F15232A8D5042B632114CABE75E188BBF22"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_r97.txt",
+                      "Length":  19650,
+                      "Sha256":  "201C9B43B0731502E7FBFEC2692F7F457542DD844AB1C43718F66F26BEC29363"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_semipistol.txt",
+                      "Length":  17201,
+                      "Sha256":  "D40EAA1797870F7C62E8271C09708D4FC55DB06562383A88A04407F8BE019D59"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_shotgun.txt",
+                      "Length":  17832,
+                      "Sha256":  "5A6C51180F23E5E11331E42079F4246C75904B6EAA3EFE1FC8709C92DAAE386D"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_shotgun_pistol.txt",
+                      "Length":  18365,
+                      "Sha256":  "459A525CF59878E1220E6DF07198CCF1F3A7088D306E4D6CC1953BC9224F2777"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_sniper.txt",
+                      "Length":  18974,
+                      "Sha256":  "AF47A67EEED9963A73FEA6E5F7C59179E9D3F76D7D082633C375FAF2FD4FBB03"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_vinson.txt",
+                      "Length":  19434,
+                      "Sha256":  "B90BD95DF9B16559E8E8F0B188EFD061A6CB97D999BB66C2B06D397CBB4C2230"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_wingman.txt",
+                      "Length":  18024,
+                      "Sha256":  "33A7766DDED1342AE67FC11B02D8C9F5989E250BEBEF1F746F19FA55C2537970"
+                  },
+                  {
+                      "Path":  "data/mods/Campaign.EnemyMultiplier/scripts/weapons/mp_weapon_wingman_n.txt",
+                      "Length":  18442,
+                      "Sha256":  "04A5850EC9599CDC7E897BA26B39B8495CD2A91098242240E76E2D64D358C27F"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/fonts/NotoSans-Medium.ttf",
+                      "Length":  452608,
+                      "Sha256":  "C801B8D2522FB554678F17F4597158B1AF3F9BE3ABD6CE35D5A3112A81E2BF39"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/mod.json",
+                      "Length":  5422,
+                      "Sha256":  "4A743D6106F46C517B8DC8438A76E1E8A3A37DE787FCF107E99C19A83ACFB8E5"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/kb_act.lst",
+                      "Length":  2337,
+                      "Sha256":  "FCEC0E796E900FE0E1E2CF80CE7955793B87DEF1586D0DED1B823A6943193838"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_angel_city.rson",
+                      "Length":  243,
+                      "Sha256":  "04310A4379286A683062F8C547DF2492958012F44B68A66DC361C4213466D6ED"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_black_water_canal.rson",
+                      "Length":  122,
+                      "Sha256":  "BD8D0E3815FE15A9BE87817C8C780B9462DC1953B42F768ECF1C55F38874F169"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_coliseum.rson",
+                      "Length":  27,
+                      "Sha256":  "5A5638283C5A6F96DD96E1C8DC4CBC03DD9C5399CC002826C04FAA473E52C5A9"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_coliseum_column.rson",
+                      "Length":  27,
+                      "Sha256":  "5A5638283C5A6F96DD96E1C8DC4CBC03DD9C5399CC002826C04FAA473E52C5A9"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_colony02.rson",
+                      "Length":  122,
+                      "Sha256":  "BD8D0E3815FE15A9BE87817C8C780B9462DC1953B42F768ECF1C55F38874F169"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_complex3.rson",
+                      "Length":  122,
+                      "Sha256":  "BD8D0E3815FE15A9BE87817C8C780B9462DC1953B42F768ECF1C55F38874F169"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_crashsite3.rson",
+                      "Length":  122,
+                      "Sha256":  "BD8D0E3815FE15A9BE87817C8C780B9462DC1953B42F768ECF1C55F38874F169"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_drydock.rson",
+                      "Length":  122,
+                      "Sha256":  "BD8D0E3815FE15A9BE87817C8C780B9462DC1953B42F768ECF1C55F38874F169"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_eden.rson",
+                      "Length":  122,
+                      "Sha256":  "BD8D0E3815FE15A9BE87817C8C780B9462DC1953B42F768ECF1C55F38874F169"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_forwardbase_kodai.rson",
+                      "Length":  123,
+                      "Sha256":  "9D189817493433E87A01929AB53C8441ECD0FBDC5A8586E9CD4B427A3062B36E"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_glitch.rson",
+                      "Length":  85,
+                      "Sha256":  "67DD6AA99532C41A7D71A04FE75947BBE3BC4B1A48B528B2AFF5E4B07DD14A92"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_grave.rson",
+                      "Length":  27,
+                      "Sha256":  "5A5638283C5A6F96DD96E1C8DC4CBC03DD9C5399CC002826C04FAA473E52C5A9"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_homestead.rson",
+                      "Length":  123,
+                      "Sha256":  "9D189817493433E87A01929AB53C8441ECD0FBDC5A8586E9CD4B427A3062B36E"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_lf_deck.rson",
+                      "Length":  29,
+                      "Sha256":  "FD8B161CAFA70B34308058883C71999304E752187B6108D47DE2C9599AB48E2D"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_lf_meadow.rson",
+                      "Length":  29,
+                      "Sha256":  "FD8B161CAFA70B34308058883C71999304E752187B6108D47DE2C9599AB48E2D"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_lf_stacks.rson",
+                      "Length":  29,
+                      "Sha256":  "FD8B161CAFA70B34308058883C71999304E752187B6108D47DE2C9599AB48E2D"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_lf_township.rson",
+                      "Length":  29,
+                      "Sha256":  "FD8B161CAFA70B34308058883C71999304E752187B6108D47DE2C9599AB48E2D"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_lf_traffic.rson",
+                      "Length":  29,
+                      "Sha256":  "FD8B161CAFA70B34308058883C71999304E752187B6108D47DE2C9599AB48E2D"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_lf_uma.rson",
+                      "Length":  29,
+                      "Sha256":  "FD8B161CAFA70B34308058883C71999304E752187B6108D47DE2C9599AB48E2D"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_relic02.rson",
+                      "Length":  70,
+                      "Sha256":  "BAB4C2A83612E4956C87B859E5DFA67703D1FBF14D31041E3A9B7C8F7E7AE791"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_rise.rson",
+                      "Length":  175,
+                      "Sha256":  "AE0E7978D498B6A9F876473D6140B1A762A9CF9B791C326C756726CBDAC0AD58"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_thaw.rson",
+                      "Length":  154,
+                      "Sha256":  "B7B90FDA246A3FB8AB3AF84D15BDCD336A0219A1A2ABDE5AB6AFE2DAB21CEF68"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/levels/mp_wargames.rson",
+                      "Length":  202,
+                      "Sha256":  "B61F03E82F236A5A8082C6BB8285AE98BFA6F8902BC3DEC776E0CB300F479A95"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/_remote_functions_sp.gnut",
+                      "Length":  38727,
+                      "Sha256":  "8C81E5FBFFA18C160929A74850AFBB6901811F557F450B6D02D4DB557AA5B899"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/client/cl_flyout.gnut",
+                      "Length":  6645,
+                      "Sha256":  "D1CC7D1CDF972AB69D8394892144EB9224D2E34967BA12A053CEC286CE82CAF1"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/client/cl_respawnselect_sp.gnut",
+                      "Length":  1966,
+                      "Sha256":  "D798A78B7DB16C28564CC94A896CD4005B551C8FA3C43C042231B48B7F5D438B"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/client/cl_sp_player.gnut",
+                      "Length":  50637,
+                      "Sha256":  "A62AA91676ED1832C1D2DD8E2F157D5B07139A97CC5FB2FD67F6190C381265AC"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/client/levels/cl_mp_wargames.nut",
+                      "Length":  2975,
+                      "Sha256":  "A0286F9C9C8989D5CCFDD78A8484876576FA008A80F87201ACBF22CFA7EBC478"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/client/objects/cl_spectre.nut",
+                      "Length":  1218,
+                      "Sha256":  "63B0BFE9768A593C2CC537DA4FDE24153E00627866B87BC800CBB9DB3547B8C2"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/client/objects/cl_stalker.nut",
+                      "Length":  4306,
+                      "Sha256":  "D7E64B66CFE04759975622E8FEF6706EA947B05C995AF4912C5B54EBB935099D"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/mp/_base_gametype.gnut",
+                      "Length":  57113,
+                      "Sha256":  "8151856B228FA87AB20C0E5398099B71BFCA28F0910AA44669AB19AA908995BE"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/mp/levels/cl_mp_glitch.nut",
+                      "Length":  5158,
+                      "Sha256":  "1E0AEF5A3F099343DAC38BE42694555D38D1171A4E67FAF1444B9C905D23E62F"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sh_beam_helper.nut",
+                      "Length":  3026,
+                      "Sha256":  "3ACBA7FEF55A2EBE7245D865C6C552BF8EA88AE1B17420E1F1E4124205FF3E99"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sh_convars.nut",
+                      "Length":  1622,
+                      "Sha256":  "C5EF85CDE7BF8532FBFDCC59DE2499AF1E4DB137BB13A179C6C086276B59476E"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sh_loadouts.nut",
+                      "Length":  137433,
+                      "Sha256":  "552E43CC29727CD4B720D68222E7565A99E604BB7B5D19E0C1C024C78CF17960"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sh_precache_weapons.nut",
+                      "Length":  7267,
+                      "Sha256":  "9302AD37AAD8B8BBEEA14C5560D8BB1EFC0763288A0813FFAB3DD1377608432C"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sh_quaternions.nut",
+                      "Length":  4172,
+                      "Sha256":  "C70EFBA985F10D877A8D47B0E792A497332569C1D14BE8E18BAE4B54B9FC8488"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sh_spawnlists.nut",
+                      "Length":  124,
+                      "Sha256":  "B22E849AE1DDC39A6EB044D403FC2E4D33ACD303C72DCBD28CC5B011FEF50ABC"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sh_toolgun_globals.nut",
+                      "Length":  142,
+                      "Sha256":  "71919FB610A5606AEE0F06CB45BF01D3BB7DDAA7B4D5E017349870B7E28862B6"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sh_toolgun_utils.nut",
+                      "Length":  2036,
+                      "Sha256":  "1240211E7ADC1872329F5B5AC0D49762A63EF38018A3852FB92F8871C0D75EA1"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sp/_gamestate_sp.gnut",
+                      "Length":  22574,
+                      "Sha256":  "1B14DB300693AA9F32DF20FF5B87A0BF161C8FBCA7C1BCF2BAD12A2861B7DD4A"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sp/_savegame.gnut",
+                      "Length":  19672,
+                      "Sha256":  "82A235124DA82D8BF4A228C3EA3DCD61B0B1B437BAD91A708B6D24158ECA3257"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sp/_sp_loadouts.nut",
+                      "Length":  54391,
+                      "Sha256":  "5A206CFAF03932775ED221113D6F93F183E312F15E33526127183DD08ED53573"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sp/sh_sp_dialogue.gnut",
+                      "Length":  40544,
+                      "Sha256":  "42D104320E1145A678B6B61ED00111E1ED7E17D1A8069F89306B7169DB21E538"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sp/sh_sp_objective.gnut",
+                      "Length":  14345,
+                      "Sha256":  "932AE492265A0FED5C85268220537024ABC23E425C0EEBF2354A4806DB6021C4"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/sp/sh_start_points.nut",
+                      "Length":  10547,
+                      "Sha256":  "6CBBB2FBB0A7D3762CAA0A46E0C5C2ADC259CA6067EF4FFC489291F5BA71C1A2"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/spawnmenu/sh_spawnmenu.nut",
+                      "Length":  16480,
+                      "Sha256":  "5A967F5D829D8371CB161829A1C726716FD8780FEDF97DE9F0823309D9BFE08C"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/spawnmenu/sh_spawnmenu_entities.nut",
+                      "Length":  8476,
+                      "Sha256":  "6CB7006BA9B8CFD6EFC411A8B09EC1EC33EAD6EEAB42D9DDD0E840F86E09B0FC"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/spawnmenu/sh_spawnmenu_saves.nut",
+                      "Length":  3024,
+                      "Sha256":  "D0347581A8688966147D9CFC22499FD97A09D512B7D6E94492B414DD0A0B1746"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/spawnmenu/sh_spawnmenu_utilities.nut",
+                      "Length":  3423,
+                      "Sha256":  "FF9E5700353EE1A6A6D0C2DA1CAF91AD71E0941EE3402453689E2899B7C73897"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/spawnmenu/sh_spawnmenu_weapons.nut",
+                      "Length":  11752,
+                      "Sha256":  "26766B08BF188C3D7322B62961CABB1DE11AC3E20E33FE50613C74E627C92761"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/spawnmenu/spmp_compiled_spawn_list.nut",
+                      "Length":  296665,
+                      "Sha256":  "05ED1C61910A8228A5568CE1B66126256D34E931FB597E52D20B111F535FFD48"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/spmp_autoprecache.nut",
+                      "Length":  11262,
+                      "Sha256":  "1B6E11B87C9752C3716A5E4FF8698CBF4D4CD2EBD020E3A022C7DBF9D57DE4FA"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/titan/_replacement_titans.gnut",
+                      "Length":  30913,
+                      "Sha256":  "69DBA4EBA12E09FD743E0BAE259E33B61CAE42B0D7923356D3DF1099883D7054"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/toolgun/cl_toolgun.nut",
+                      "Length":  8684,
+                      "Sha256":  "4E517178DAE891B2E433CC75FB6725F87FA22DBD033C845D5D6703D479C3DA97"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/toolgun/sh_spawnmenu.nut",
+                      "Length":  14991,
+                      "Sha256":  "F67182A1579457960BB09AAB927B47E811788A949259F22F5F58CCD313FACBA6"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/toolgun/sh_spawnmenu_entities.nut",
+                      "Length":  4150,
+                      "Sha256":  "4F9C025D344D91E86F50767EDCF1EBE7E7C6850CBF2EA5C3E53204BBAA2F8548"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/toolgun/sh_spawnmenu_saves.nut",
+                      "Length":  5294,
+                      "Sha256":  "012217219836FDC57195B499D19103B4110CE6C90D3EC50A2061BB8600349B31"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/toolgun/sh_spawnmenu_weapons.nut",
+                      "Length":  10068,
+                      "Sha256":  "3F320280F4ABF418BE12DB187E05AA5706BBAA6A2D7E3C57117C9FD2CEA8E1AF"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/toolgun/sh_toolgun.nut",
+                      "Length":  1851,
+                      "Sha256":  "52A46664E55A2FE7B2F2EABA0C0AE8CCCCDB6DE7322696231D871E6EDD0B35AE"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/toolgun/sv_save_loader.nut",
+                      "Length":  3939,
+                      "Sha256":  "2375D8F71CBA17985F47455DBFDCB2A5E9BA2D349949B73CC3BAE18D5D7ED168"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/toolgun/sv_save_writer.nut",
+                      "Length":  2932,
+                      "Sha256":  "EAA6E47E94A2B85B16C099217358EA0561F6C5F49CD711F81B769D21FBE64415"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/toolgun/sv_toolgun.nut",
+                      "Length":  12420,
+                      "Sha256":  "0C309B83D8B6FF53E9B947101AB6F4372F185C800F5739FA4A89763417CEF1A0"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/toolgun/ui_toolgun.nut",
+                      "Length":  6377,
+                      "Sha256":  "BC04210A47F6163B7B01F7E6358EB10353A2D6B092789C59513DF58576734A28"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_camera.nut",
+                      "Length":  9766,
+                      "Sha256":  "2F51A77843E708BC8EB1CCADFD66705FD49C89D12B85812C560DD32A35DE5A95"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_nudge_prop.nut",
+                      "Length":  1870,
+                      "Sha256":  "8DAABBEC17FAC60EFD45B86BED2D6AB7BCA66051AAE88684EC5761AA05C289E9"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_prop_info.nut",
+                      "Length":  1294,
+                      "Sha256":  "3B40F9FAFA9D5773B658632FDDC74B6CD6EA2FF88DA121709EDDD4F00C9DBC3E"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_prop_spawner.nut",
+                      "Length":  973,
+                      "Sha256":  "7CA0675079EAD3C9E5426C79BEAEB9B9E89D3E0647D10ECFA6B17E8CF4EBE486"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_remove_prop.nut",
+                      "Length":  1361,
+                      "Sha256":  "B6E3EF90921D00B38A77E33F5D2FC7EFA579D2B661596CD6F191314BF1120777"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_rope.nut",
+                      "Length":  4339,
+                      "Sha256":  "615B2CFF5405EB467F37BE3B598C88DCCAB997FA98DEE70BA7B05286464F2820"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_spawn_point.nut",
+                      "Length":  2471,
+                      "Sha256":  "35869087646C917FF042A871870D434DDEA393E925307E9079106E40504A8C35"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_stacker.nut",
+                      "Length":  8338,
+                      "Sha256":  "9A87BA6EDB172EE9259EF92AD2AD10C1482BE3B449B731AA4F275C6437B6D980"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_teleporter.nut",
+                      "Length":  12228,
+                      "Sha256":  "A3C453F773F49E9F39F935EA848E44AA1766939F694E4F859B036097904CF332"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_throw.nut",
+                      "Length":  2271,
+                      "Sha256":  "255A4160CC46598B68FCA2648F0A31F3FD4AEA28C3EBD37C728AAE341D39DEDA"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_timeshift_mirror.nut",
+                      "Length":  2043,
+                      "Sha256":  "742CE88F1D95FB4A7E80C9C32790F87C7722D9458BC8E259F2A39A61D0B66ABB"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_unweld.nut",
+                      "Length":  890,
+                      "Sha256":  "22024955DDC710409D74879085D88108B5DD1B6A5160AC0AAA7C9D0B3204BB80"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_weld.nut",
+                      "Length":  1688,
+                      "Sha256":  "46F7BC76A1ADD6E061DD170BB821B0F7BC0FD6527145F602353A92E4A5493C77"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/tools/sh_tool_zipline.nut",
+                      "Length":  5786,
+                      "Sha256":  "E8892FFFB8536A271777B820F66ACE6089FF98CBBBA2402BC8F5758922817311"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/ui/_menus.nut",
+                      "Length":  55786,
+                      "Sha256":  "CE4F4DC012A5440A3EA8368D50FD02DACBEABCEEF34A960AAA5438FD57D276B0"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/ui/menu_single_player.nut",
+                      "Length":  20844,
+                      "Sha256":  "5C6E80B33ECCB605B9A722E429920F551C0EA2463B5D7677BB69C07F4418CBB3"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/ui/panel_mainmenu.nut",
+                      "Length":  21963,
+                      "Sha256":  "0AEFE8C782EEFEA19FE41A9EA42C020824A0D4764475817D58A4003D8FD94CA1"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/weapons/mp_ability_holopilot.nut",
+                      "Length":  9662,
+                      "Sha256":  "9A7EB81FD6CB0F480D213B1B788F40966A86F06ED6A2E5BC612120D4E3720AE9"
+                  },
+                  {
+                      "Path":  "data/mods/Icepick.Framework/scripts/vscripts/weapons/mp_weapon_shotgun_pistol.nut",
+                      "Length":  5130,
+                      "Sha256":  "A8364D285F1086E399D82B57FF2E19EE46962D8777ABADB97273C93C2D291200"
+                  },
+                  {
+                      "Path":  "data/pakcache.dat",
+                      "Length":  2025636,
+                      "Sha256":  "8B7A3557C5D671C264450A86697F17B788D93EE2E662704E95E4794FF01C0CA4"
+                  },
+                  {
+                      "Path":  "data/spawnlists/all-models.txt",
+                      "Length":  292566,
+                      "Sha256":  "087B0B39DB690E9B545902BD4B8DA0D880EBE23B8BF806A9B32E203BF62CF0F9"
+                  },
+                  {
+                      "Path":  "Newtonsoft.Json.dll",
+                      "Length":  662528,
+                      "Sha256":  "F58C374FFCAAE4E36D740D90FBF7FE70D0ABB7328CD9AF3A0A7B70803E994BA4"
+                  },
+                  {
+                      "Path":  "Titanfall-2-Icepick.exe",
+                      "Length":  483328,
+                      "Sha256":  "F94288A80651AB0842490EB85B25ADA122B09BAEE1996C86E6F28C35C2251C7D"
+                  },
+                  {
+                      "Path":  "TTF2SDK.dll",
+                      "Length":  5358592,
+                      "Sha256":  "452CCE9C189BC80DA19880B06B57BDF35CF76DCC1C4FECE090BE6E845BE24816"
+                  }
+              ],
+    "FileCount":  172
+}
